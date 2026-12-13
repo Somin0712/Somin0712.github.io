@@ -360,13 +360,13 @@ figcaption b{color:#14110f;font-weight:600}
 <div class="k">Project 2 · Co-first author, review in Biosensors and Bioelectronics · 2024</div>
 <h2>Increasing the stability of electrolyte-gated organic synaptic transistors (EGOSTs) for neuromorphic implants</h2>
 <div class="cols"><div class="txt">
-<p class="lead">EGOSTs can emulate synaptic plasticity in a single device, so they are promising building blocks for neuromorphic implants. However, practical long-term use needs devices that keep working in the body.</p>
-<div class="note"><b>My role.</b> Co-first author with equal contribution. I drafted the environmental stability section and the part of the operational stability section on suppressing the oxygen reduction reaction (ORR). I also designed Figure 1 and made Figures 3–5 and part of Figure 7 (perspective). I took part in discussing and revising the other sections.</div>
-<div class="boxes g1"><div class="box"><h3>Objectives</h3><ul><li>Explore strategies to ensure mechanical, environmental and operational stability in organic transistors</li><li>Examine state-of-the-art neuromorphic implants that use these strategies, and identify what still needs to improve</li></ul></div>
-<div class="box"><h3>Outcomes</h3><ul><li>Design guidelines for keeping electronic and ionic transport stable in vivo</li><li>A perspective on the remaining challenges for stable, long-term EGOST implants</li></ul></div>
-<div class="box"><h3>Future applications</h3><ul><li>Implants: operational stability so closed-loop implants work reliably in vivo</li><li>Wearable ultrasound: mechanical stability with an elastiff layer</li><li>Fiber circuits: nanoscale hydrophobic encapsulation that keeps sweat-exposed fibers thin</li></ul></div></div>
+<p class="lead">Electrolyte-gated organic synaptic transistors (EGOSTs) are promising for neuromorphic implants because of their energy efficiency and tunable synaptic plasticity. However, these devices must operate stably in vivo to be commercialized. This review organizes design strategies for materials and devices that ensure stability by dividing stability requirements into three categories (mechanical, environmental, and operational), and presents an overview of the latest neuromorphic implants along with perspectives on future improvements.</p>
+<div class="note"><b>My role.</b> Co-first author; contributed to the environmental stability section and the ORR part of the operational stability section; designed Figure 1; produced Figures 3–5 and part of Figure 7</div>
+<div class="boxes g1"><div class="box"><h3>Objectives</h3><ul><li>Strategies for ensuring mechanical, environmental, and operational stability in EGOSTs</li><li>State-of-the-art neuromorphic implants that incorporate stability strategies, and areas for future improvement</li></ul></div>
+<div class="box"><h3>Outcomes</h3><ul><li>Guidelines on materials and device design strategies for maintaining the stability essential to commercializing neuromorphic implants</li><li>Technical challenges that EGOST research must overcome to develop stable, long-term implants</li></ul></div>
+<div class="box"><h3>Future applications</h3><ul><li>Development of biocompatible implants with robust mechanical, environmental, and operational stability</li><li>Extension of some strategies to wearable devices</li></ul></div></div>
 </div><div class="figs">
-<figure><img src="img/bb_fig1.jpg" alt="Mechanical, environmental and operational stability around an EGOST in a soft neuromorphic implant"><figcaption><b>Fig. 1.</b> Three kinds of stability needed for EGOSTs in soft neuromorphic implants.</figcaption></figure>
+<figure><img src="img/bb_fig1.jpg" alt="Mechanical, environmental and operational stability around an EGOST in a soft neuromorphic implant"><figcaption><b>Fig. 1.</b> Schematic of the types of stability required for the successful implementation of EGOSTs in soft neuromorphic implants.</figcaption></figure>
 <div class="cite"><a href="https://doi.org/10.1016/j.bios.2024.116444">Lee, S.-W., Kim, S., Kim, K.-N. et al. Biosensors and Bioelectronics 261, 116444 (2024)</a></div>
 </div></div>
 
@@ -388,47 +388,26 @@ figcaption b{color:#14110f;font-weight:600}
 .mine2{float:right;font-size:12px;color:var(--accent);margin-left:8px}
 </style>
 
-<h3 style="font-family:Inter,sans-serif;font-size:14px;font-weight:600;margin:34px 0 0">Key EGOST parameters</h3>
-<div class="params">
-<div><b>g<sub>m</sub></b>Transconductance: how strongly the drain current responds to the gate, set by μC*</div>
-<div><b>μC*</b>Figure of merit for ionic–electronic transport; high C* can trap charges and lower μ</div>
-<div><b>ΔV<sub>Hys</sub></b>Hysteresis window that separates short-term, long-term and non-volatile behavior</div>
-<div><b>τ<sub>ON</sub>, τ<sub>OFF</sub></b>Switching times, tuned to match the target synapse</div>
-<div><b>PPF index</b>A2/A1 for paired spikes, used to decode temporal information</div>
-<div><b>Energy per event</b>Low energy limits heating of surrounding tissue</div>
-</div>
-
 <div class="stab">
-<h3 class="sh">Mechanical stability</h3>
-<p class="why">Soft tissue and moving organs stretch the device; mismatch with rigid parts can cause inflammation and failure. EGOSTs should stretch to about 70% without losing transport.</p>
-<div class="cat2"><div class="cat"><h4>Intrinsic methods</h4><div class="strat">
-<div><b>Nanoconfinement (CONPHINE)</b>The polymer semiconductor forms nanofibrils inside an elastomer matrix; the matrix releases stress while the fibrils keep charge transport.<span class="num">Mobility 0.59 → 0.55 cm² V⁻¹ s⁻¹ at 100% strain</span></div>
-<div><b>Less side-chain-attached backbone</b>Fewer side chains densify π–π stacking and let chains rearrange under strain.<span class="num">Crack-free to 200% strain; normalized transconductance 223 S cm⁻¹, the highest for stretchable electrochemical transistors</span></div>
-</div></div><div class="cat"><h4>Extrinsic methods</h4><div class="strat">
-<div><b>Elastomer–semiconductor–elastomer stack</b>Sandwiching a brittle polymer between elastomers spreads stress and suppresses microcracks.<span class="num">Relative resistance change ΔR/R₀ about 3.3, versus 17, at 50% strain</span></div>
-<div><b>Tough interface</b>Dynamic hydrogen bonds between interface layers dissipate energy.<span class="num">Crack onset 40% → 110%</span></div>
-<div><b>Honeycomb channel</b>Pores in the film deform instead of the polymer itself.<span class="num">Crack onset 62% → 112%; transconductance down only 8–13% after 1000 cycles at 30% strain</span></div>
-<div><b>Elastiff layer</b>Stiff patterned regions in a soft substrate shield the active area at high device density.<span class="num">&lt;10% device strain at 100% global strain; 340 transistors cm⁻²</span></div>
+<h3 class="sh">Environmental stability<span class="mine">Drafted by me</span></h3>
+<p class="why">Values reported in the studies reviewed.</p>
+<div class="cat2"><div class="cat"><h4>Encapsulation</h4><div class="strat">
+<div><b>Stretchable polymer encapsulation</b>Encapsulation with a stretchable polymer such as PDMS can mitigate the degradation of EGOSTs in ambient conditions. However, a stretchable polymer layer is inherently porous, so it is more permeable to external substances than rigid encapsulation.<span class="num">On-shelf stability &gt;130 d</span></div>
+<div><b>Hydrophobic surface modification</b>Tethering fluorinated chains to the surface of a stretchable polymer semiconductor can provide both high environmental and mechanical stability with minimal loss of EGOST function.<span class="num">Water permeability &lt;10⁻²¹ m² s⁻¹ Pa⁻¹</span><span class="num">Charge-carrier mobility of ~1 cm² V⁻¹ s⁻¹ in water and sweat for &gt;30 d</span><span class="num">Mobility maintained at 100% strain and over 1,000 stretching–releasing cycles at 50% strain</span></div>
+</div></div><div class="cat"><h4>Non-toxicity and biodegradation</h4><div class="strat">
+<div><b>Biocompatible electrolytes</b>Natural gelatin can serve as a biocompatible electrolyte without chemical synthesis.<span class="num">Peak g<sub>m</sub> of ~0.3 mS; transfer characteristics maintained for 5 d</span></div>
+<div><b>Biocompatible additives</b>Incorporating the additive [MTEOA][MeOSO₃] into PEDOT:PSS improves both the biocompatibility and the performance of electrochemical transistors.<span class="num">Electrical conductivity &gt;1,000 S cm⁻¹</span><span class="num">Cell viability &gt;98%</span><span class="num">Normalized g<sub>m</sub> of 22.3 (±4.5) mS μm⁻¹</span><span class="num">Response time of ~40.57 μs</span><span class="num">&gt;95% of I<sub>D</sub> retained after 5,000 switching cycles</span></div>
+<div><b>Biodegradable materials</b>Poly(lactic-co-glycolic acid) (PLGA) serves as a biodegradable substrate and insulating layer, and water-soluble polyvinyl alcohol (PVA) separates the insulator from the substrate.<span class="num">Array yield of 100% for 2 d, dropping to 36% by day 4</span><span class="num">Average g<sub>m</sub> decreased from 8.9 mS initially to 4.0 mS by day 6</span></div>
 </div></div></div>
 </div>
 
 <div class="stab">
-<h3 class="sh">Environmental stability<span class="mine">Drafted by me</span></h3>
-<p class="why">In the body, water and oxygen degrade the channel. Every material must also be safe for tissue.</p>
-<div class="cat2"><div class="cat"><h4>Encapsulation</h4><div class="strat"><div><b>Stretchable encapsulation</b>PDMS encapsulation kept the transfer curve almost unchanged on the shelf, but stretchable polymers are porous.<span class="num">Shelf stability &gt;130 d; water permeability 10⁻¹⁵–10⁻¹⁸ m² s⁻¹ Pa⁻¹</span></div><div><b>Surface fluorination</b>Fluorinated chains tethered to the channel surface make it hydrophobic while it stays stretchable: a universal, nanoscale encapsulation.<span class="num">&lt;10⁻²¹ m² s⁻¹ Pa⁻¹; mobility about 1 cm² V⁻¹ s⁻¹ after &gt;30 d in water and sweat</span></div></div></div><div class="cat"><h4>Non-toxicity and biodegradation</h4><div class="strat"><div><b>Biocompatible materials</b>Gelatin electrolytes and a biocompatible additive in PEDOT:PSS raise safety without giving up performance.<span class="num">&gt;1000 S cm⁻¹; &gt;98% skin-cell viability after 4 days</span></div><div><b>Biodegradable devices</b>A PLGA-based transistor array worked for a few days and then degraded, with no visible inflammation in rats.<span class="num">Array yield 100% for 2 days, 36% by day 4</span></div></div></div></div>
+<h3 class="sh">Operational stability (Redox stability for ORR suppression)<span class="mine">Drafted by me</span></h3>
+<div class="strat">
+<div><b>Molecular tuning to control the IP</b>An ionization potential (IP) of ≥4.9 eV makes the two-electron ORR unfavorable. A copolymer of glycolated pyridine-flanked diketopyrrolopyrrole (gPyDPP) and 3,3′-methoxybithiophene, p(gPyDPP-MeOT2), with an IP of 5.0 eV, was used as the channel material.<span class="num">Negligible change in I<sub>on</sub> after 400 cycles at V<sub>G</sub> = 0.5 V</span></div>
+<div><b>CB and BCF additives</b>BCF (a Lewis acid) prevented oxidative degradation, whereas CB (a high-boiling-point solvent) modified the crystalline orientation, thereby simultaneously enhancing performance and stability.<span class="num">μC* of 556.31 F cm⁻¹ V⁻¹ s⁻¹, significantly higher than that of an electrochemical transistor with a pristine film</span><span class="num">Improved stability, with a smaller decrease in I<sub>D</sub> than an electrochemical transistor with only the CB additive</span></div>
+<div><b>Polymer glue layer to inhibit water and oxygen permeation</b>A polymer glue layer composed of a blend of polyethylene oxide (PEO) and lithium bis(trifluoromethanesulfonyl)imide (LiTFSI) prevents water and oxygen, which cause the ORR, from permeating from the electrolyte layer.<span class="num">Device without the glue layer: I<sub>D</sub> fell to &lt;10% of its initial value after 2 h of operation</span><span class="num">Device with the glue layer: 85% of the initial I<sub>D</sub> retained</span></div>
 </div>
-
-<div class="stab">
-<h3 class="sh">Operational stability</h3>
-<p class="why">During operation, the oxygen reduction reaction can produce H₂O₂ that damages both the channel and tissue. Swelling can also change the film's microstructure for good.</p>
-<div class="cat2"><div class="cat"><h4>Redox stability</h4><div class="strat"><div><span class="mine2">Drafted by me</span><b>Molecular tuning of ionization potential</b>An IP of at least 4.9 eV makes the two-electron ORR unfavorable; methoxy groups also protect the backbone.<span class="num">Negligible change in on-current after 400 cycles at a gate voltage of −0.5 V; no H₂O₂</span></div><div><span class="mine2">Drafted by me</span><b>Additives</b>A Lewis acid (BCF) traps oxygen and suppresses oxidative degradation; chlorobenzene improves the microstructure.<span class="num">μC* 108 → 556 F cm⁻¹ V⁻¹ s⁻¹</span></div><div><span class="mine2">Drafted by me</span><b>Polymer glue layer</b>A PEO/LiTFSI layer between channel and electrolyte blocks water and oxygen without hurting doping.<span class="num">85% of drain current kept after 2 h, versus &lt;10% without</span></div></div></div><div class="cat"><h4>Morphological stability</h4><div class="strat"><div><b>Side-chain redistribution</b>Redistributing glycol side chains along the backbone limits water swelling without lowering μC*.<span class="num">98% of current kept after ~700 cycles, versus 15%</span></div><div><b>Alkyl/glycol side-chain blend</b>Alkyl chains hinder the expansion of glycol chains and keep dense π–π stacking.<span class="num">90% of on-current kept after 100 sweeps</span></div></div></div></div>
-</div>
-
-
-<div class="stab">
-<h3 class="sh">Perspective</h3>
-<ul style="margin:0 0 10px;padding-left:18px;max-width:46em"><li><b>Softness, not only stretch.</b> Devices are still far stiffer than soft tissue, so the next step is matching tissue modulus.</li><li><b>Time.</b> In vivo tests so far last days; clinical use needs safety data over months to years.</li><li><b>Endurance.</b> Today's devices last long enough for inference, not yet for learning on the implant.</li></ul>
-<p class="why" style="margin:0">The review closes by calling for EGOSTs integrated with sensors, processors and power supplies into closed-loop implants.</p>
 </div>
 <div class="pnav"><a href="#projects">All projects</a><a href="#home">Timeline</a><a href="#p1">Previous: project 1</a><a href="#p3">Next: project 3</a></div>
 </section></div>
